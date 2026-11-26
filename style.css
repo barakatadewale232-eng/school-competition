@@ -1,0 +1,104 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color:orange;
+    text-align: center;
+}
+
+.poster {
+    width: 600px;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    color: black;
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 16px;
+    color: black;
+}
+
+.title {
+    margin: 25px 0;
+}
+
+.title h2 {
+    margin: 0;
+    font-size: 32px;
+    color: black;
+}
+
+.title h3 {
+    margin: 5px 0;
+    font-size: 45px;
+    color: black;
+}
+
+.competition-image {
+    width: 50%;
+    height: 300px;
+    object-fit: open;
+    border-radius: 20px;
+}
+
+.welcome {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.details div {
+    background-color:orange;
+    padding: 10px;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.details strong {
+    color: #123c69;
+}
+
+.details p {
+    margin-bottom: 0;
+}
+
+button {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #123c69;
+}
+
+footer {
+    margin-top: 20px;
+    color: #555;
+}
+
